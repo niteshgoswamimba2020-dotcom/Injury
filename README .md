@@ -191,7 +191,7 @@ This project demonstrates practical skills in:
 Add a screenshot of your completed dashboard here:
 
 ```markdown
-![Injury Analytics Dashboard](dashboard.png)
+dashboard.png
 ```
 
 ## 👨‍💻 Project
